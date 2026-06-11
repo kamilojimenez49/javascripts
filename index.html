@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pokedex</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ENCABEZADO -->
+  <header>
+    <div class="pokeball"></div>
+    <h1>Pokedex</h1>
+  </header>
+
+  <!-- BUSCADOR -->
+  <div class="buscador">
+    <h2>Buscar Pokemon</h2>
+    <div class="fila-input">
+      <input type="text" id="inputBuscar" placeholder="Cargando lista..." disabled />
+      <button id="btnBuscar" onclick="buscar()" disabled>Buscar</button>
+      <button id="btnLimpiar" onclick="limpiar()">Limpiar</button>
+    </div>
+    <p id="estado"></p>
+  </div>
+
+  <!-- AQUI APARECEN LOS RESULTADOS -->
+  <div id="resultados"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
